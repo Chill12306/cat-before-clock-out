@@ -1,0 +1,19 @@
+{
+  "name": "six-oclock-cats",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "六点了，猫呢？—— 像素风办公室找猫小游戏",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}
